@@ -137,7 +137,7 @@ it, as you wish.
    to import the latest version, but the API might change in the future, to load
    this specific version load:
 
-   `import: https://github.com/LiaTemplates/plantUML/blob/0.0.11/README.md`
+   `import: https://raw.githubusercontent.com/LiaTemplates/plantUML/0.0.11/README.md`
 
 2. Copy the definitions into your Project
 
